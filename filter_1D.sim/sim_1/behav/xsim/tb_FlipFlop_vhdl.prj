@@ -1,7 +1,0 @@
-# compile vhdl design source files
-vhdl xil_defaultlib  \
-"../../../../filter_1D.srcs/sources_1/new/FlipFlop.vhd" \
-"../../../../filter_1D.srcs/sim_1/new/tb_FlipFlop.vhd" \
-
-# Do not sort compile order
-nosort
