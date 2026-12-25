@@ -1,0 +1,38 @@
+# ===== Vivado : fichiers générés =====
+*.cache/
+*.hw/
+*.runs/
+*.sim/
+*.gen/
+*.ip_user_files/
+.Xil/
+xsim.dir/
+*.jou
+*.log
+*.str
+*.pb
+*.wdb
+*.backup.*
+webtalk*
+usage_statistics_webtalk.*
+vivado*.zip
+
+# ===== Simulation (waveforms) =====
+*.vcd
+*.ghw
+*.wlf
+
+# ===== Bitstreams =====
+*.bit
+*.bin
+*.mcs
+*.prm
+
+# ===== Éditeurs / OS =====
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
